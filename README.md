@@ -6,7 +6,7 @@ A collection of Capture the Flag (CTF) write-ups documenting my hands-on cyberse
 
 | Platform | Documented Challenges |
 |---|---:|
-| [CyLab Security Academy](./cylab-academy/) | 17 |
+| [CyLab Security Academy](./cylab-academy/) | 19 |
 
 ## Skills & Tools
 

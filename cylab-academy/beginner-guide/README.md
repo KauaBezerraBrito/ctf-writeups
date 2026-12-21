@@ -9,7 +9,7 @@ Write-ups for introductory CTF challenges covering Linux, networking, cryptograp
 | Section 1 (Sanity) | 3/3 | Completed |
 | Section 2 (CyberChef) | 4/4 | Completed |
 | Section 3 | 6/6 | Completed |
-| Section 4 (Python) | 4/6 | In Progress |
+| Section 4 (Python) | 6/6 | Completed |
 
 ## Section 1 — Sanity
 
@@ -39,3 +39,5 @@ Write-ups for introductory CTF challenges covering Linux, networking, cryptograp
 - [PW Crack 1](./section-04-python/pw-crack-1.md)
 - [PW Crack 2](./section-04-python/pw-crack-2.md)
 - [PW Crack 3](./section-04-python/pw-crack-3.md)
+- [PW Crack 4](./section-04-python/pw-crack-4.md)
+- [PW Crack 5](./section-04-python/pw-crack-5.md)
