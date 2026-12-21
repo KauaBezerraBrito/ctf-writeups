@@ -6,4 +6,4 @@ Write-ups for challenges solved on [CyLab Security Academy](https://cylabacademy
 
 | Learning Path | Documented Challenges | Status |
 |---|---:|---|
-| [The Beginner's Guide to the Challenge Library](./beginner-guide/) | 17 | In Progress |
+| [The Beginner's Guide to the Challenge Library](./beginner-guide/) | 19 | In Progress |
